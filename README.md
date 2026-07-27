@@ -1,20 +1,14 @@
-def calculator():
-    a = float(input("Enter first number: "))
-    b = float(input("Enter second number: "))
-    op = input("Enter operator (+, -, *, /): ")
+import random
 
-    if op == "+":
-        print("Result:", a + b)
-    elif op == "-":
-        print("Result:", a - b)
-    elif op == "*":
-        print("Result:", a * b)
-    elif op == "/":
-        if b != 0:
-            print("Result:", a / b)
-        else:
-            print("Cannot divide by zero")
+number = random.randint(1, 100)
+
+while True:
+    guess = int(input("Guess a number (1-100): "))
+
+    if guess == number:
+        print("Correct! You guessed it.")
+        break
+    elif guess < number:
+        print("Too low!")
     else:
-        print("Invalid operator")
-
-calculator()
+        print("Too high!")
